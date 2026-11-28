@@ -286,14 +286,6 @@ a {
   font-size: 30px;
   color: var(--accent);
 }
-.art-coordinate {
-  position: absolute;
-  right: 0;
-  bottom: 45px;
-  color: #77796e;
-  font-size: 9px;
-  line-height: 1.7;
-}
 .hero-foot {
   display: flex;
   align-items: center;
@@ -309,11 +301,6 @@ a {
   width: 42px;
   height: 1px;
   background: var(--accent);
-}
-.hero-foot-note {
-  margin-left: auto;
-  font-size: 11px;
-  color: var(--muted);
 }
 .intro-strip {
   background: var(--accent);
@@ -535,26 +522,6 @@ a {
   border: 1px solid var(--line);
   padding: 6px 9px;
   border-radius: 2px;
-}
-.project-links {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-top: 25px;
-  padding-top: 17px;
-  border-top: 1px solid var(--line);
-}
-.project-links a {
-  font-size: 11px;
-  font-weight: 700;
-}
-.project-links a span {
-  color: var(--accent);
-  margin-left: 8px;
-}
-.project-link-note {
-  font-size: 9px;
-  color: #77796e;
 }
 .dealio-visual {
   background: radial-gradient(
@@ -1337,19 +1304,11 @@ a {
     width: 230px;
     height: 290px;
   }
-  .art-coordinate {
-    right: 7px;
-    bottom: 18px;
-    font-size: 8px;
-  }
   .hero-foot {
     gap: 10px;
   }
   .hero-foot .mono {
     font-size: 8px;
-  }
-  .hero-foot-note {
-    font-size: 9px;
   }
   .strip-inner {
     height: auto;
@@ -1429,9 +1388,6 @@ a {
   }
   .project-info p {
     font-size: 11px;
-  }
-  .project-link-note {
-    font-size: 8px;
   }
   .more-projects {
     grid-template-columns: 1fr;
