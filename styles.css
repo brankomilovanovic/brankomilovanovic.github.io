@@ -1110,6 +1110,14 @@ a {
   transform: translateY(0);
 }
 @media (max-width: 900px) {
+  .nav.open {
+    padding: 22px 0;
+    a {
+      border: 0;
+      padding: 17px 22px;
+      background: var(--surface);
+    }
+  }
   .section-wrap {
     width: min(100% - 44px, 720px);
   }
@@ -1222,7 +1230,7 @@ a {
   }
   .nav {
     position: fixed;
-    inset: 70px 0 0;
+    inset: 50px 0 0;
     background: var(--bg);
     display: flex;
     flex-direction: column;
