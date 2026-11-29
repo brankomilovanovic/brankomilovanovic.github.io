@@ -1112,6 +1112,7 @@ a {
 @media (max-width: 900px) {
   .nav.open {
     padding: 22px 0;
+    background: transparent;
     a {
       border: 0;
       padding: 17px 22px;
@@ -1230,7 +1231,7 @@ a {
   }
   .nav {
     position: fixed;
-    inset: 50px 0 0;
+    inset: 45px 0 0;
     background: var(--bg);
     display: flex;
     flex-direction: column;
